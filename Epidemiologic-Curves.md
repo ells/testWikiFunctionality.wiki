@@ -2,6 +2,9 @@ Epidemiologic curves, typically referred to as epi curves, are a staple of any p
 
 ![Utah epi curve](https://github.com/ells/testWikiFunctionality/blob/main/utahEpiCurve.PNG?raw=true)
 
+>Above is an example of epidemiologic curves displayed on [Utah Department of Health's COVID-19 Case Count Dashboard](https://coronavirus.utah.gov/case-counts/). Utah Department of Health's COVID-19 Case Count Dashboard
+
 These visualizations can be further customized with colors to overlay additional categorical variables onto an epidemiologic curve, be they clinical or demographic.
 
 ![](https://github.com/ells/testWikiFunctionality/blob/main/utah_coloredEpiCurve.PNG?raw=true)
+>Above is an example of epidemiologic curves that have been colored by a categorical variable for addition context. This figure is displayed on [Utah Department of Health's COVID-19 Case Count Dashboard](https://coronavirus.utah.gov/case-counts/). Utah Department of Health's COVID-19 Case Count Dashboard
