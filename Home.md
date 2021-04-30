@@ -1,1 +1,2 @@
+## Genomic Dashboards
 This wiki document is designed to identify dashboard elements that are commonly used to improve situational awareness and a better understanding of geospatial and temporal patterns arising from SARS-CoV-2 genomic data sources. This document is meant to serve as an introduction to common elements, focusing on SARS-CoV-2 genomic data, as well as provide simple examples using open source technologies. 
