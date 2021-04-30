@@ -4,7 +4,15 @@ The most common means of visualizing variant proportions over multiple time poin
 
 ![variant tracker](https://github.com/ells/testWikiFunctionality/blob/main/cdc_variant_tracker_updated.png?raw=true)
 
->Above is an example of a refined way to display variants over time, developed by the CDC and available at the [Variant Proportions](https://covid.cdc.gov/covid-data-tracker/#variant-proportions) subsection of the [CDC COVID Data Tracker](https://covid.cdc.gov/covid-data-tracker/#datatracker-home). Note that additional context is provided by a table, footnotes, and additional highlighting elements to direct the readers attention to the most relevant information.
+>Above is an example of a refined way to display variants over time, developed by the CDC and available at the [Variant Proportions](https://covid.cdc.gov/covid-data-tracker/#variant-proportions) subsection of the [CDC COVID Data Tracker](https://covid.cdc.gov/covid-data-tracker/#datatracker-home). 
+
+In the figure above, there are a number of subtle cues and interactive layers that provide additional context and detail to the reader. For example:
+* The most recent two-week span is:
+    1. highlighted with a bold selection border to focus the attention
+    2. marked with a double-asterisk to denote that it is subject to change due a to sample collection and processing delay
+* Only the most prevalent variants are labeled with text to prevent overplotting
+* The stacked bar chart is accompanied by a color-matched table to help provide additional detail, such as estimated proportions and confidence intervals
+
 
 There are alternative visualizations that depict continuous time, rather than cutting the dataset up into discrete time bins. One prominent example of this are the variants tracking visualization that is powered by Nextstrain, shown below. This methodology enables visual tracking of variant frequency over time at the cost of comparative metrics offered by discrete time bins.
 
